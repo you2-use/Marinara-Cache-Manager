@@ -3,7 +3,7 @@
   "version": 1,
   "config": {
     "name": "캐시 매니저",
-    "version": "2.4.0",
+    "version": "2.4.1",
     "description": "채팅방별 캐시 적중률과 절감액을 보여 주고, 캐시가 깨지는 원인 점검과 예열·대화 정리까지 도와주는 확장입니다.",
     "runtime": "client",
     "enabled": false,
